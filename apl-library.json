@@ -3,7 +3,7 @@
  "package": "graphot",
  "version": "1.0.0",
  "title": "مكتبة graphot للغة APL",
- "description": "مكتبة graphot للغة APL. كلمات عربية للغة APL تلف حزمة graphot.",
+ "description": "نقل أمثل على الرسوم البيانية المتناثرة بأسماء عربية: الإعدادات والمسائل وحلّها.",
  "entry": "graphot_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
